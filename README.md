@@ -44,3 +44,9 @@ This project uses a Decision Tree Classifier to analyze various patient vitals (
 
 ## 📊 Dataset
 The application requires `final_dataset.csv` to be present in the root directory. This dataset contains the historical training data.
+
+
+## OUTPUT
+
+![IMG-20251206-WA0000](https://github.com/user-attachments/assets/094699e8-0d61-4940-87b3-7affa7073428)
+
